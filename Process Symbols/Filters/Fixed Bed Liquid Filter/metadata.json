@@ -1,0 +1,24 @@
+{
+  "id": "52353137-0211-4e80-9be3-95480bb6451c",
+  "name": "Fixed Bed Liquid Filter",
+  "description": "Fixed Bed Liquid Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Fixed Bed Liquid Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Fixed Bed Liquid Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

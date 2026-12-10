@@ -1,0 +1,25 @@
+{
+  "id": "3fc19c31-0248-4a77-9752-6d62e2e7854e",
+  "name": "Rotary Liquid Filter",
+  "description": "Rotary Liquid Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Rotary Liquid Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Rotary Liquid Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter",
+    "Rotary"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

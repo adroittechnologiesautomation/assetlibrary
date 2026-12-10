@@ -1,0 +1,24 @@
+{
+  "id": "623e2d04-5f06-4669-9c12-eb82c1664c6f",
+  "name": "Filter 2",
+  "description": "Filter 2.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Filter 2.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Filter 2.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

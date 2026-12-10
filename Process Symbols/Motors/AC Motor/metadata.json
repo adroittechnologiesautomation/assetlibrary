@@ -1,0 +1,29 @@
+{
+  "id": "08d84139-e06e-4d88-8c5d-6345cae8dd86",
+  "name": "AC Motor",
+  "description": "AC Motor.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "AC Motor.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "AC Motor.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Manufacturing",
+    "Mining",
+    "Power Generation"
+  ],
+  "tags": [
+    "Motor",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

@@ -1,0 +1,24 @@
+{
+  "id": "31bc0d3c-782f-429b-b8ad-128f02b06af2",
+  "name": "Cartridge Gas Filter",
+  "description": "Cartridge Gas Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Cartridge Gas Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Cartridge Gas Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

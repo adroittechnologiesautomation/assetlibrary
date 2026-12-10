@@ -1,0 +1,24 @@
+{
+  "id": "e2ae9925-cc12-439c-87a9-ceb3266a9ae2",
+  "name": "Roll Air Filter",
+  "description": "Roll Air Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Roll Air Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Roll Air Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

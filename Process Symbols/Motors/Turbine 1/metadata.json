@@ -1,0 +1,24 @@
+{
+  "id": "2b2bc2e4-dd6a-4134-821d-5645ee40259b",
+  "name": "Turbine 1",
+  "description": "Turbine 1.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Turbine 1.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Turbine 1.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Turbine"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

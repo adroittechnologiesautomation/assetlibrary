@@ -1,0 +1,29 @@
+{
+  "id": "dfbf3ae1-504b-44f8-add0-95e6e4805d89",
+  "name": "Electric Motor 1",
+  "description": "Electric Motor 1.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Electric Motor 1.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Electric Motor 1.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Manufacturing",
+    "Mining",
+    "Power Generation"
+  ],
+  "tags": [
+    "Motor",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

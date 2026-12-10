@@ -1,0 +1,24 @@
+{
+  "id": "e60a25aa-4b07-4b9f-815a-ac9e08293849",
+  "name": "Primary Filter Mid Effect Filter",
+  "description": "Primary Filter Mid Effect Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Primary Filter Mid Effect Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Primary Filter Mid Effect Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

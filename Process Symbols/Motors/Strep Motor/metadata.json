@@ -1,0 +1,29 @@
+{
+  "id": "56c999b2-9312-40ef-83ae-a7980841d571",
+  "name": "Strep Motor",
+  "description": "Strep Motor.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Strep Motor.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Strep Motor.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Manufacturing",
+    "Mining",
+    "Power Generation"
+  ],
+  "tags": [
+    "Motor",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

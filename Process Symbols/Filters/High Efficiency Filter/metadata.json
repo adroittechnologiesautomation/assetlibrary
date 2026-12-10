@@ -1,0 +1,24 @@
+{
+  "id": "bbc08971-d562-4b2d-b211-16c7f78d300a",
+  "name": "High Efficiency Filter",
+  "description": "High Efficiency Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "High Efficiency Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "High Efficiency Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

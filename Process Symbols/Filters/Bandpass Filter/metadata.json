@@ -1,0 +1,24 @@
+{
+  "id": "15d51fb8-67b6-49cb-9fda-26b249a33ede",
+  "name": "Bandpass Filter",
+  "description": "Bandpass Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Bandpass Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Bandpass Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

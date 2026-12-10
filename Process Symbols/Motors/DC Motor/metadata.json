@@ -1,0 +1,29 @@
+{
+  "id": "70ff57a8-dbb8-41eb-a95f-9511726dedde",
+  "name": "DC Motor",
+  "description": "DC Motor.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "DC Motor.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "DC Motor.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Manufacturing",
+    "Mining",
+    "Power Generation"
+  ],
+  "tags": [
+    "Motor",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

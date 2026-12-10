@@ -1,0 +1,24 @@
+{
+  "id": "5c92f146-49b8-4c4b-8949-f3241ba86956",
+  "name": "Oxygen Enriched Filter",
+  "description": "Oxygen Enriched Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Oxygen Enriched Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Oxygen Enriched Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

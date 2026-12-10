@@ -1,0 +1,24 @@
+{
+  "id": "fb1169e2-dcfd-434f-a73a-c646ad0d9ee4",
+  "name": "Filter 5",
+  "description": "Filter 5.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Filter 5.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Filter 5.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

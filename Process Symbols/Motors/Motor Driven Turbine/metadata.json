@@ -1,0 +1,30 @@
+{
+  "id": "6266a5b2-57f0-4279-a487-cf8d8086ada4",
+  "name": "Motor Driven Turbine",
+  "description": "Motor Driven Turbine.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Motor Driven Turbine.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Motor Driven Turbine.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Manufacturing",
+    "Mining",
+    "Power Generation"
+  ],
+  "tags": [
+    "Motor",
+    "Turbine",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

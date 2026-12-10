@@ -1,0 +1,29 @@
+{
+  "id": "e751c976-4c20-4fd6-93b6-ad1fb7e387da",
+  "name": "Motor 7",
+  "description": "Motor 7.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Motor 7.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Motor 7.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Manufacturing",
+    "Mining",
+    "Power Generation"
+  ],
+  "tags": [
+    "Motor",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

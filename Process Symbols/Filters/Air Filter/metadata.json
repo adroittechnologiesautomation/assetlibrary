@@ -1,0 +1,24 @@
+{
+  "id": "113b189a-8092-4228-81a6-1cda2c622b47",
+  "name": "Air Filter",
+  "description": "Air Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Air Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Air Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

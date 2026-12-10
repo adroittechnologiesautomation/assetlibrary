@@ -1,0 +1,29 @@
+{
+  "id": "4fbd146a-75be-461a-bd13-213b86145d0b",
+  "name": "Diesel Motor",
+  "description": "Diesel Motor.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Diesel Motor.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Diesel Motor.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Manufacturing",
+    "Mining",
+    "Power Generation"
+  ],
+  "tags": [
+    "Motor",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

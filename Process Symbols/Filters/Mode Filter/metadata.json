@@ -1,0 +1,24 @@
+{
+  "id": "a518ff13-a37d-48a3-83e4-f01ab6c9ee3a",
+  "name": "Mode Filter",
+  "description": "Mode Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Mode Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Mode Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

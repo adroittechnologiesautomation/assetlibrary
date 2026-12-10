@@ -1,0 +1,24 @@
+{
+  "id": "bc92c0d7-ba6d-4dae-8bcf-1874205094ec",
+  "name": "Highpass Filter",
+  "description": "Highpass Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Highpass Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Highpass Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

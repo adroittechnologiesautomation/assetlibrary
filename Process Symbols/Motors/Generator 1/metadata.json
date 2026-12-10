@@ -1,0 +1,24 @@
+{
+  "id": "ab28d091-838e-4a2b-b250-692de473bdd9",
+  "name": "Generator 1",
+  "description": "Generator 1.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Generator 1.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Generator 1.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Generator"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

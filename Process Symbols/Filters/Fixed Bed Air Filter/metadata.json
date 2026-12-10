@@ -1,0 +1,24 @@
+{
+  "id": "7ef4bd36-a072-42cb-8419-eb76f6cc4983",
+  "name": "Fixed Bed Air Filter",
+  "description": "Fixed Bed Air Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Fixed Bed Air Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Fixed Bed Air Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

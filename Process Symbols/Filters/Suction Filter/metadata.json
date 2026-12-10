@@ -1,0 +1,24 @@
+{
+  "id": "18781737-b589-4aee-b0c8-159976d85d99",
+  "name": "Suction Filter",
+  "description": "Suction Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Suction Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Suction Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

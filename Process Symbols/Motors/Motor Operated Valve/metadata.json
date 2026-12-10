@@ -1,0 +1,29 @@
+{
+  "id": "bb1e5b03-f120-47c2-a2aa-bb4191fe9a48",
+  "name": "Motor Operated Valve",
+  "description": "Motor Operated Valve.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Motor Operated Valve.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Motor Operated Valve.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Water & Wastewater",
+    "Oil & Gas",
+    "Power Generation"
+  ],
+  "tags": [
+    "Valve",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

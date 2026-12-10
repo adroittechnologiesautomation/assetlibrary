@@ -1,0 +1,24 @@
+{
+  "id": "1102a1ed-b5ba-460c-b7ba-608597c91f94",
+  "name": "Lowpass Filter",
+  "description": "Lowpass Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Lowpass Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Lowpass Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

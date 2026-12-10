@@ -1,0 +1,24 @@
+{
+  "id": "9dfe2828-0e9f-4754-aad5-98f130484ee2",
+  "name": "Biological Filter",
+  "description": "Biological Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Biological Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Biological Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

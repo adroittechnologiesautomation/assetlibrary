@@ -1,0 +1,29 @@
+{
+  "id": "ceae2cb2-4f2a-4395-8bb8-da26e822bfea",
+  "name": "Motor 8",
+  "description": "Motor 8.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Motor 8.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Motor 8.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Manufacturing",
+    "Mining",
+    "Power Generation"
+  ],
+  "tags": [
+    "Motor",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

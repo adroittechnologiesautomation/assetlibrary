@@ -1,0 +1,29 @@
+{
+  "id": "f4e1b4b9-c243-40b2-a2ac-955c20facd89",
+  "name": "Motor Generator",
+  "description": "Motor Generator.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Motor Generator.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Motor Generator.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [
+    "Manufacturing",
+    "Mining",
+    "Power Generation"
+  ],
+  "tags": [
+    "Motor",
+    "Motorized"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

@@ -1,0 +1,24 @@
+{
+  "id": "b5295539-f0f7-4b10-864e-b13b9cee937f",
+  "name": "HEPA Gas Filter",
+  "description": "HEPA Gas Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "HEPA Gas Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "HEPA Gas Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

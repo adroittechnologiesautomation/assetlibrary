@@ -1,0 +1,24 @@
+{
+  "id": "db1fee31-0dbb-4346-aa54-cbd601cf933a",
+  "name": "Liquid Filter",
+  "description": "Liquid Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Liquid Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Liquid Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

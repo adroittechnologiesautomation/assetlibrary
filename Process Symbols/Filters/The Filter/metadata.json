@@ -1,0 +1,24 @@
+{
+  "id": "e17b52d2-a6ee-4f8a-97be-c9a4c002d41b",
+  "name": "The Filter",
+  "description": "The Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "The Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "The Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

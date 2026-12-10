@@ -1,0 +1,25 @@
+{
+  "id": "086b9a4a-ccac-4f10-bb13-ea93794453af",
+  "name": "Rotary Filter",
+  "description": "Rotary Filter.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Rotary Filter.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Rotary Filter.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter",
+    "Rotary"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

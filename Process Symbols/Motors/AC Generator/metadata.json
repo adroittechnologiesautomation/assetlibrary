@@ -1,0 +1,24 @@
+{
+  "id": "bc675ed7-f327-4e25-b9fe-48304b54bbbe",
+  "name": "AC Generator",
+  "description": "AC Generator.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "AC Generator.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "AC Generator.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Generator"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

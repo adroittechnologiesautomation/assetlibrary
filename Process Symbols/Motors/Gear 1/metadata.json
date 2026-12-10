@@ -1,0 +1,24 @@
+{
+  "id": "a416e3ad-3c57-4de4-92d7-cf39a5ee1177",
+  "name": "Gear 1",
+  "description": "Gear 1.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Motors",
+  "version": "0.0.1",
+  "fileName": "Gear 1.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Gear 1.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Gear"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}

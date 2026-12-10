@@ -1,0 +1,24 @@
+{
+  "id": "27bed426-a879-48ed-b0b5-43487a4e005e",
+  "name": "Filter 4",
+  "description": "Filter 4.",
+  "author": "Adroit Technologies",
+  "category": "Process Symbols/Filters",
+  "version": "0.0.1",
+  "fileName": "Filter 4.viz",
+  "fileType": "Graphic",
+  "previewImages": [
+    "Filter 4.png"
+  ],
+  "ownerType": "official",
+  "licenseType": "free",
+  "currency": "ZAR",
+  "documentation": "",
+  "industries": [],
+  "tags": [
+    "Filter"
+  ],
+  "averageRating": 0.0,
+  "ratingCount": 0,
+  "downloadCount": 0
+}
